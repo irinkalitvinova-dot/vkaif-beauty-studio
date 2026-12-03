@@ -975,5 +975,56 @@
 
 
 </script>
+<style>
+/* подгонка под экран ноутбука (100%) */
+@media (min-width:981px) and (max-height:960px){
+html body #ceny,html body #sterilnost,html body #master,html body #shkola,html body #otzyvy{padding-top:88px;padding-bottom:3vh}
+/* цены */
+html body #ceny .prices__head{margin-bottom:2vh}
+html body #ceny .prices__head h2{font-size:min(4.4rem,7.4vh)}
+html body #ceny .prices__head h2::after,html body #sterilnost .clean2__head h2::after,html body #master .master__copy h2::after,html body #shkola .school__copy h2::after{margin-top:1.4vh}
+html body #ceny .prices__btns{margin-bottom:2vh}
+html body #ceny .prices__btns>*{min-height:0;height:min(134px,17vh);padding-top:1.5vh;padding-bottom:1.5vh}
+html body #ceny .prices__note{margin-top:1.5vh;max-width:110ch;font-size:clamp(13px,2vh,15px)}
+html body #ceny .prices__terms{margin-top:2vh;display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px}
+html body #ceny .prices__terms li{display:block;padding:1.5vh 0}
+html body #ceny .prices__terms span{font-size:clamp(14px,2.4vh,19px)}
+html body #ceny .cta{margin-top:2.4vh}
+/* гигиена */
+html body #sterilnost .clean2__head{padding-top:0}
+html body #sterilnost .clean2__head h2{font-size:min(4rem,7vh)}
+html body #sterilnost .clean2 .facts li{padding-top:1.3vh;padding-bottom:1.3vh}
+html body #sterilnost .clean2 .facts span,html body #sterilnost .clean2 p{font-size:clamp(13px,2.2vh,16px);line-height:1.4}
+html body #sterilnost .clean2 .cta{margin-top:2vh}
+html body #sterilnost .belt{margin-top:1.5vh}
+html body #sterilnost .belt__tile{width:min(17rem,19vh);margin-bottom:4vh}
+/* мастер */
+html body #master .master__copy h2{font-size:min(4rem,7.2vh)}
+html body #master .lines p{font-size:clamp(15px,2.5vh,20px)}
+html body #master .master__fig{height:min(37rem,calc(100vh - 120px));width:auto;max-width:100%}
+/* школа */
+html body section#shkola{min-height:0}
+html body #shkola .school__copy{max-width:min(50rem,54%)}
+html body #shkola .school__copy h2{font-size:min(5rem,8vh)}
+html body #shkola .school__copy>p{margin-top:2vh;font-size:clamp(14px,2.4vh,19px);max-width:60ch}
+html body #shkola .facts{margin-top:2vh}
+html body #shkola .facts li{padding-top:1.2vh;padding-bottom:1.2vh}
+html body #shkola .facts li *{font-size:clamp(13px,2.2vh,16px);line-height:1.4}
+html body #shkola .cta{margin-top:2.4vh}
+/* отзывы */
+html body #otzyvy .reviews__head{margin-bottom:2.5vh}
+html body #otzyvy .reviews__head h2{font-size:min(4.4rem,7.4vh)}
+html body #otzyvy .rbelt{zoom:.88}
+/* запись */
+html body section#zapis{min-height:0;height:100vh;padding-top:80px}
+html body section#zapis .close__inner{padding-top:1vh;padding-bottom:1vh;align-items:center}
+html body section#zapis .close__inner h2{font-size:min(5rem,9vh)}
+html body section#zapis .close__inner p{margin-top:2vh}
+html body section#zapis .close__btns{margin-top:2.5vh}
+html body section#zapis .close__meta{gap:1vh;font-size:clamp(14px,2.3vh,17px)}
+html body section#zapis .close__tel{font-size:min(3.4rem,6.5vh);padding-block:0}
+html body section#zapis .foot{margin-top:0;padding-bottom:2vh}
+}
+</style>
 </body>
 </html>
